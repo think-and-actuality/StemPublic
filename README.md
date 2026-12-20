@@ -52,8 +52,8 @@ Get-FileHash .\StemStudio_Setup_v0.14.2.exe
 
 ## 요금과 라이선스
 
-- 지금은 베타입니다. **2027년 1월 31일까지** 라이선스 키 없이 모든 기능을 무료로 쓸 수 있습니다.
-- 그 뒤에도 StemVideo 에서 프로젝트를 열고 편집하고 저장하는 것은 무료입니다. 영상 · 오디오 · 자막 · 리포트를 내보내려면 라이선스가 필요합니다.
+- 지금은 베타 무료 기간입니다. 라이선스 키 없이 모든 기능을 쓸 수 있습니다.
+- 무료 기간이 끝난 뒤에도 StemVideo 에서 프로젝트를 열고 편집하고 저장하는 것은 무료입니다. 영상 · 오디오 · 자막 · 리포트를 내보내려면 라이선스가 필요합니다.
 - [이용약관](https://stem.dallago.me/terms) · [개인정보처리방침](https://stem.dallago.me/privacy)
 
 ## 문의와 오류 신고
@@ -90,7 +90,7 @@ Stem Studio is currently available as the Korean edition. An international editi
 
 **Requirements:** 64-bit Windows 10 or 11, about 1 GB of free disk space, and a 64-bit DAW that supports VST 3 if you want to use the plug-ins.
 
-**Licence:** this is a beta. All features are free, with no licence key, until **31 January 2027**. After that, opening, editing and saving projects in StemVideo stays free; exporting requires a licence.
+**Licence:** this is a beta. All features are currently free, with no licence key. After the free period ends, opening, editing and saving projects in StemVideo stays free; exporting requires a licence.
 
 **Support:** [stem@dallago.me](mailto:stem@dallago.me)
 
