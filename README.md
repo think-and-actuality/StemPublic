@@ -4,7 +4,7 @@ AI-powered audio stem separation and voice restoration tools.
 
 ## Downloads
 
-Check the **[Releases](https://github.com/tvbox07/StemPublic/releases)** page for the latest downloads.
+Check the **[Releases](https://github.com/think-and-actuality/StemPublic/releases)** page for the latest downloads.
 
 ### Available Editions
 
