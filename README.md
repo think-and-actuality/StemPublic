@@ -39,7 +39,7 @@
 받은 파일이 원본인지는 릴리스 본문의 SHA-256 과 비교해 확인할 수 있습니다.
 
 ```powershell
-Get-FileHash .\StemStudio_Setup_v0.14.2.exe
+Get-FileHash .\StemStudio_Setup_v0.14.3.exe
 ```
 
 이미 쓰고 계시면 그 위에 그대로 설치하면 됩니다. 등록 정보와 설정은 유지됩니다.
